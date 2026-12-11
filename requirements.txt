@@ -1,0 +1,15 @@
+# Перевірено з Python 3.14 (Linux). Версії — ті, з якими отримано результати записки.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.0.6
+# залежності matplotlib/pandas, зафіксовані для повної відтворюваності
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.65.0
+kiwisolver==1.5.1
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+six==1.17.0

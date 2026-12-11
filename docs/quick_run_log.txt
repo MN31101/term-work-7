@@ -1,0 +1,23 @@
+$ ./run_all.sh --quick
+== 1/5 базова модель: верифікація та експерименти (experiments.py)
+verification done 12.6
+warmup 1620.0 41.2
+runs {'pilot': 3, 'values': [0.4844789356984479, 0.4883720930232558, 0.4777777777777778], 'mean': 0.48354293549982713, 'sigma': 0.0053588199409016725, 'eps': 0.0025, 'beta': 0.95, 't_phi': 1.959963984540054, 'p_clt': 18, 'p_cheb': 92, 'shapiro_p': 0.7099926268251926, 'p_used': 3} 55.2
+factorial done 64.4
+anova done 71.3
+all done 117.3
+== 2/5 реалістична модель: експерименти (experiments_r.py)
+[     3 c] verification base
+[    12 c] verification done
+[    14 c] tactical done, p = 3
+[    19 c] factorial done
+[    20 c] anova done
+[    24 c] t_wait curve done
+[    29 c] all done
+== 3/5 графіки результатів (charts.py)
+графіки збережено в quick/figures
+== 4/5 структурні схеми (schemes.py)
+схеми збережено в quick/figures
+== 5/5 структура мережі Петрі з коду (export_model.py)
+структуру моделі збережено в quick/figures
+Готово за 166 с. Результати: quick/out*/results.json, рисунки: quick/figures/

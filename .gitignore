@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+# результати повторного запуску (еталонні результати лежать у results/ і figures/)
+out/
+out_r/
+quick/
